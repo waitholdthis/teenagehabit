@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "TeenageHabit",
+    "slug": "teenagehabit",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FFFBEB"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.teenagehabit.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFBEB"
+      },
+      "package": "com.teenagehabit.app"
+    },
+    "plugins": ["expo-router"],
+    "scheme": "teenagehabit",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
